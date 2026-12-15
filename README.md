@@ -1,88 +1,84 @@
-<h1 align="center">Hi 👋, I'm Pankaj Sharma</h1>
-<h3 align="center">Cloud Infrastructure Engineer | DevOps | AI/ML Infrastructure</h3>
+<h1 align="center">Pankaj Sharma</h1>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=pnkjshrma99&label=Profile%20views&color=0e75b6&style=flat" alt="pnkjshrma99" />
+<p align="center">
+  <strong>DevOps Engineer &nbsp;·&nbsp; Cloud Infrastructure &nbsp;·&nbsp; Platform Reliability</strong>
 </p>
 
-- 🔭 I’m currently working on **GCP, Kubernetes, Vault, CI/CD, and cloud automation**
-- 🌱 I’m currently learning **advanced AI/ML systems, LLM infrastructure, and scalable cloud platforms**
-- 🛠️ I work with **Google Cloud Platform, GKE, Terraform, ArgoCD, Vault, Prometheus, Grafana, and Python**
-- 🚀 I enjoy building **secure, reliable, and cost-optimized cloud systems**
-- 🤝 I’m looking to collaborate on **real-world cloud, DevOps, and AI infrastructure projects**
-- 🧠 I like working on **automation, observability, security, and platform engineering**
-- ⚡ Fun fact: I often turn manual infrastructure tasks into scripts and repeatable workflows
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/pankaj-sharma-9a6623325/" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pankaj-sharma99" height="30" width="40" />
-</a>
-<a href="https://www.codechef.com/users/pankajsharma98" target="blank">
-  <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="pankajsharma98" height="30" width="40" />
-</a>
-<a href="https://codeforces.com/profile/pnkjshrma10" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="pnkjshrma10" height="30" width="40" />
-</a>
+<p align="center">
+  <a href="https://www.credly.com/badges/1ecca00c-d14e-4ce1-903c-ab3b8fb4e338/public_url">AWS Certified Solutions Architect – Associate</a>
+  <br>
+  <a href="https://portfolio-nu-eight-8ibk78u7mv.vercel.app/">Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:workwithpankaj22@gmail.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="#selected-projects">Selected projects</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://cloud.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="gcp" width="40" height="40"/>
-  </a>
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/>
-  </a>
-  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/>
-  </a>
-  <a href="https://argo-cd.readthedocs.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/argocd/argocd-original.svg" alt="argocd" width="40" height="40"/>
-  </a>
-  <a href="https://prometheus.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="prometheus" width="40" height="40"/>
-  </a>
-  <a href="https://grafana.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="grafana" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
+I build and run Kubernetes platforms on **AWS and Google Cloud**. My work spans the full release cycle, from provisioning clusters with Terraform to deploying services with Argo CD and responding to incidents on call.
+
+## Production engineering
+
+| Result | Engineering work |
+| :--- | :--- |
+| **50%** less setup time | Built reusable Terraform modules for development, staging, and production. |
+| **25%** fewer failed deployments | Added tests, security scans, and approval gates to GitHub Actions and GitLab CI. |
+| **40%** less time to detect incidents | Built dashboards around service reliability targets and routed alerts to PagerDuty. |
+| **20%** lower monthly cloud spend | Identified idle resources, resized instances, and introduced Spot Instances. |
+
+## Selected projects
+
+### [AWS deployment pipeline](https://github.com/pnkjshrma99/8byte-devops-assignment)
+
+A reference architecture for deploying a PostgreSQL-backed API to ECS Fargate. The repository includes a local Docker Compose setup, Terraform for AWS, and a staged release workflow with security scans and manual production approval.
+
+`Terraform` `ECS Fargate` `GitHub Actions` `PostgreSQL`
+
+### [Wiskor](https://wiskor.vercel.app/)
+
+A remote job search platform that processes **10,000+ listings daily** from more than 20 sources. I used RabbitMQ to queue work, Redis to cache results, and readiness checks on EKS to keep traffic off new pods until they could serve requests.
+
+`FastAPI` `RabbitMQ` `Redis` `Amazon EKS`
+
+### [PerceptionPro](https://github.com/pnkjshrma99/Pro-Perception)
+
+A sentiment analysis dashboard for exploring how feedback changes over time. I built the Flask API and improved analytical query throughput by **70%** with PostgreSQL indexing, query tuning, and connection pooling.
+
+`Python` `Flask` `PostgreSQL` `Plotly`
+
+## Tools I use
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/argocd/argocd-original.svg" alt="Argo CD" title="Argo CD" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36">
 </p>
 
-<h3 align="left">What I do:</h3>
+- **Cloud & containers** — AWS, Google Cloud, EKS, GKE, Kubernetes, Docker, Helm
+- **Infrastructure & delivery** — Terraform, Terragrunt, Ansible, Argo CD, GitHub Actions, GitLab CI, Jenkins
+- **Observability & security** — Prometheus, Grafana, Datadog, PagerDuty, Vault, AWS Secrets Manager, IAM
+- **Automation & data** — Linux, Python, Bash, SQL, Temporal Cloud, PostgreSQL, Redis, RabbitMQ
 
-- Cloud infrastructure design and management on **Google Cloud Platform**
-- Kubernetes deployment and operations using **GKE, ArgoCD, and Helm**
-- Secret management and security workflows using **Vault**
-- CI/CD automation and release engineering
-- Monitoring and observability with **Prometheus, Grafana, and Cloud Monitoring**
-- Infrastructure scripting and automation using **Python and Bash**
-- Cloud cost optimization, reliability improvements, and platform debugging
-- AI/ML infrastructure support including **LLM, RAG, and model serving workflows**
+<details>
+<summary><strong>More about my work in security and AI infrastructure</strong></summary>
 
-<h3 align="left">Focus Areas:</h3>
+I configured dynamic credentials and secret rotation with HashiCorp Vault and AWS Secrets Manager. I also reviewed IAM permissions and network policies with security teams preparing for HIPAA and SOC 2 audits.
 
-- Cloud-native architecture
-- DevOps automation
-- Security and access management
-- Observability and incident troubleshooting
-- AI infrastructure and deployment pipelines
-- Reliable and scalable production systems
+I’m currently exploring GPU scheduling on Kubernetes for model serving and retrieval-augmented generation workloads.
+
+</details>
+
+---
+
+<p align="center">
+  <strong>Open to remote DevOps and platform engineering roles worldwide</strong><br>
+  India (UTC+5:30) &nbsp;·&nbsp; Flexible overlap with US and European hours<br>
+  <a href="mailto:workwithpankaj22@gmail.com">workwithpankaj22@gmail.com</a>
+</p>
+
+
 
