@@ -27,12 +27,6 @@ I build and run Kubernetes platforms on **AWS and Google Cloud**. My work spans 
 
 ## Selected projects
 
-### [AWS deployment pipeline](https://github.com/pnkjshrma99/8byte-devops-assignment)
-
-A reference architecture for deploying a PostgreSQL-backed API to ECS Fargate. The repository includes a local Docker Compose setup, Terraform for AWS, and a staged release workflow with security scans and manual production approval.
-
-`Terraform` `ECS Fargate` `GitHub Actions` `PostgreSQL`
-
 ### [Wiskor](https://wiskor.vercel.app/)
 
 A remote job search platform that processes **10,000+ listings daily** from more than 20 sources. I used RabbitMQ to queue work, Redis to cache results, and readiness checks on EKS to keep traffic off new pods until they could serve requests.
